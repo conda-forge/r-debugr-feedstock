@@ -3,7 +3,7 @@
 
 package:
   name: r-debugr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 96f5086952695f10d5c71ae52e0c3e4cf63ff3ae6dd08d4a01a0ad088106d851
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
